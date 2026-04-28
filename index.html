@@ -1,20 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
     <title>Dashboard</title>
 
     <style>
         body {
-            margin: 0;
-            font-family: Arial, sans-serif;
+            font-family: Arial;
             background: #1e1e2f;
-            color: Red;
+            color: white;
             text-align: center;
-        }
-
-        h1 {
-            margin: 30px 0;
         }
 
         .container {
@@ -22,73 +16,63 @@
             grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
             gap: 20px;
             padding: 20px;
-            max-width: 800px;
-            margin: auto;
         }
 
         .card {
             background: #2c2c3e;
             padding: 20px;
-            border-radius: 15px;
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            background: #3a3a5a;
-            transform: scale(1.05);
+            border-radius: 10px;
         }
 
         .card img {
             width: 50px;
-            height: 50px;
         }
 
-        .card a {
+        a {
             text-decoration: none;
             color: white;
-            display: block;
-        }
-
-        .card p {
-            margin-top: 10px;
         }
     </style>
 </head>
+
 <body>
 
-    <h1>Shreya's Dashboard</h1>
+<h1>My Links</h1>
 
-    <div class="container">
+<div class="container" id="links"></div>
 
-        <div class="card">
-            <a href="https://www.google.com" target="_blank">
-                <img src="https://img.icons8.com/color/96/google-logo.png">
-                <p>Google</p>
-            </a>
-        </div>
+<script>
+    const sites = [
+        {
+            name: "Google",
+            url: "https://google.com",
+            icon: "https://img.icons8.com/color/96/google-logo.png"
+        },
+        {
+            name: "YouTube",
+            url: "https://youtube.com",
+            icon: "https://img.icons8.com/color/96/youtube-play.png"
+        },
+        {
+            name: "GitHub",
+            url: "https://github.com",
+            icon: "https://img.icons8.com/ios-glyphs/90/github.png"
+        }
+    ];
 
-        <div class="card">
-            <a href="https://www.youtube.com" target="_blank">
-                <img src="https://img.icons8.com/color/96/youtube-play.png">
-                <p>YouTube</p>
-            </a>
-        </div>
+    const container = document.getElementById("links");
 
-        <div class="card">
-            <a href="https://www.github.com" target="_blank">
-                <img src="https://img.icons8.com/ios-glyphs/90/github.png">
-                <p>GitHub</p>
-            </a>
-        </div>
-
-        <div class="card">
-            <a href="https://www.linkedin.com" target="_blank">
-                <img src="https://img.icons8.com/color/96/linkedin.png">
-                <p>LinkedIn</p>
-            </a>
-        </div>
-
-    </div>
+    sites.forEach(site => {
+        container.innerHTML += `
+            <div class="card">
+                <a href="${site.url}" target="_blank">
+                    <img src="${site.icon}">
+                    <p>${site.name}</p>
+                </a>
+            </div>
+        `;
+    });
+</script>
 
 </body>
 </html>

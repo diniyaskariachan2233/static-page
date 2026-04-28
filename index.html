@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #1e1e2f;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 30px 0;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .card {
+            background: #2c2c3e;
+            padding: 20px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            background: #3a3a5a;
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 50px;
+            height: 50px;
+        }
+
+        .card a {
+            text-decoration: none;
+            color: white;
+            display: block;
+        }
+
+        .card p {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My Quick Links</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <a href="https://www.google.com" target="_blank">
+                <img src="https://img.icons8.com/color/96/google-logo.png">
+                <p>Google</p>
+            </a>
+        </div>
+
+        <div class="card">
+            <a href="https://www.youtube.com" target="_blank">
+                <img src="https://img.icons8.com/color/96/youtube-play.png">
+                <p>YouTube</p>
+            </a>
+        </div>
+
+        <div class="card">
+            <a href="https://www.github.com" target="_blank">
+                <img src="https://img.icons8.com/ios-glyphs/90/github.png">
+                <p>GitHub</p>
+            </a>
+        </div>
+
+        <div class="card">
+            <a href="https://www.linkedin.com" target="_blank">
+                <img src="https://img.icons8.com/color/96/linkedin.png">
+                <p>LinkedIn</p>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
